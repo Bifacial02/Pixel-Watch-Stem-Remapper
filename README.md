@@ -1,3 +1,5 @@
+<img width="512" height="512" alt="play_store_icon_512" src="https://github.com/user-attachments/assets/a39ede49-bf63-4c96-b8dd-d659826ca7ad" />
+
 EN: 
 # Pixel Stem Remapper v0.9.0
 
