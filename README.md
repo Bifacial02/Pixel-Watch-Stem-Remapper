@@ -2,7 +2,7 @@
 
 Control the secondary button on your Wear OS smartwatch (tested on Pixel Watch 3): launch apps quickly, control media playback (with protection against accidental activation when volume is ≤ 1%), toggle the flashlight, or trigger system actions—all via 1, 2, or 3 presses.
 
-## Download Release Files (2 APKs)
+## Download Release Files (2 APKs) in Releases
 - **`PixelStemRemapper-v0.9.0-phone.apk`** — Android smartphone app (includes language selection, configuration for 1×/2×/3× presses, synchronization with the watch, and phone media playback controls).
 - **`PixelStemRemapper-v0.9.0-watch.apk`** — Wear OS smartwatch app.
 
