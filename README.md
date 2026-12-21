@@ -7,6 +7,8 @@ Control the secondary button on your Wear OS smartwatch (tested on Pixel Watch 3
 - **`PixelStemRemapper-v0.9.0-phone.apk`** — Android smartphone app (includes language selection, configuration for 1×/2×/3× presses, synchronization with the watch, and phone media playback controls).
 - **`PixelStemRemapper-v0.9.0-watch.apk`** — Wear OS smartwatch app.
 
+**Requirements**: Android 8.0+ smartphone, Wear OS 3.0+ (API 30+) watch; both APKs must be installed for full functionality (language, settings, phone media player control).
+**Privacy**: The AccessibilityService is used solely to intercept physical button presses — no screen content is read, and no data is transmitted anywhere.
 
 ## What’s new in v0.9.0
 - New transparent logo and optimized icons for all screen densities.
