@@ -59,7 +59,6 @@ RU:
 
 ❤️**Ваша поддержка проекта**: 
 - <https://www.donationalerts.com/r/bifacial_> 
-- 2204 2402 1060 9261
 - usdt (TRC20) TMXwzynKYfC58wJyFfMkQtWAHKoe7egcqC
 - BTC 14zZAZjv6b3b3ipzNihBCVKPuXuweqnMH8
 
