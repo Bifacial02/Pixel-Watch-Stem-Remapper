@@ -21,7 +21,7 @@ Control the secondary button on your Wear OS smartwatch (tested on Pixel Watch 3
 
 ## Fixes and additions in v0.9.1
 - Prevention of single-click registration during button hold (for Gemini): Previously, a click was registered the moment the button was pressed (`ACTION_DOWN`). Now, a short click is only registered upon release (`ACTION_UP`). A long hold (defined as ≥ 350 ms by default, or triggered by `repeatCount > 0`, `FLAG_LONG_PRESS`, or `FLAG_CANCELED`) cancels any pending clicks and ensures no click event is fired.
-- New global setting: A "Do not trigger single-click when holding (for Gemini)" toggle and a threshold slider (200–700 ms) have been added to the smartphone app (available in all 8 supported languages), the watch app (with threshold options of 280 / 350 / 450 / 550 ms), and the web simulator (where you can test the "hold" behavior by pressing and holding the watch button or the Space key).
+- New global setting: A "Do not trigger single-click when holding (for Gemini)" toggle and a threshold slider (200–700 ms) have been added to the smartphone app (available in all 8 supported languages), the watch app (with threshold options of 280 / 350 / 450 / 550 ms).
 - Minor fix: Restored a missing import for `HorizontalDivider` in the phone app's `MainActivity.kt`.
 
 ## How to install from GitHub Releases
@@ -57,7 +57,7 @@ RU:
 
 ## Что исправлено и добавлено в v0.9.1
 - Защита от 1× нажатия при удержании кнопки (для Gemini): раньше клик регистрировался сразу в момент нажатия (ACTION_DOWN). Теперь короткое нажатие засчитывается только при отпускании (ACTION_UP), а долгое удержание (по умолчанию ≥ 350 мс, а также repeatCount > 0, FLAG_LONG_PRESS или FLAG_CANCELED) отменяет любые ожидающие клики и полностью пропускается.
-- Новая настройка везде: переключатель «Не запускать 1× при удержании (для Gemini)» и ползунок порога 200–700 мс добавлены на смартфон (на всех 8 языках), на часы (280 / 350 / 450 / 550 мс) и в веб-симулятор (кнопку на часах или Space можно зажать и проверить пропуск HOLD).
+- Новая настройка везде: переключатель «Не запускать 1× при удержании (для Gemini)» и ползунок порога 200–700 мс добавлены на смартфон (на всех 8 языках), на часы (280 / 350 / 450 / 550 мс).
 - Попутный фикс: возвращён недостающий импорт HorizontalDivider в телефонном MainActivity.kt.
 
 ## Как установить с GitHub Releases
