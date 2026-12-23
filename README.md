@@ -24,6 +24,11 @@ Control the secondary button on your Wear OS smartwatch (tested on Pixel Watch 3
 - New global setting: A "Do not trigger single-click when holding (for Gemini)" toggle and a threshold slider (200–700 ms) have been added to the smartphone app (available in all 8 supported languages), the watch app (with threshold options of 280 / 350 / 450 / 550 ms).
 - Minor fix: Restored a missing import for `HorizontalDivider` in the phone app's `MainActivity.kt`.
 
+## What’s new in v0.9.2
+- A dedicated toggle, "Allow player in Android Auto" (enabled by default), has been added—available on the smartphone (in all 8 supported languages, with a "connected/disconnected" status indicator) and on the watch (Android Auto: On/Off).
+- When Android Auto is connected, the volume limit of ≤ 1% is automatically bypassed; this exception does not apply to standard Bluetooth headphones or speakers.
+- Android Auto detection is implemented without requiring unnecessary permissions, utilizing UiModeManager.UI_MODE_TYPE_CAR and the official content://androidx.car.app.connection API.
+
 ## How to install from GitHub Releases
 1. Install `PixelStemRemapper-phone.apk` on your smartphone and select your language upon the first launch.
 2. Install `PixelStemRemapper-watch.apk` on your watch using **Wear Installer 2**, **Bugjaeger**, or `adb install`.
